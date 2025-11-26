@@ -59,7 +59,7 @@ int Email_validation(struct AddressBook *addressBook, char e[], int l, int cc)
 		{
 			if(e[i] == '@')
 			{
-				if(!(((e[i-1] >= 'a' && e[i-1] <= 'z') || (e[i-1] >= '0' && e[i-1])) && ((e[i+1] >= 'a' && e[i+1] <= 'z') || (e[i+1] >= '0' && e[i+1] <= '9'))))
+				if(!(((e[i-1] >= 'a' && e[i-1] <= 'z') || (e[i-1] >= '0' && e[i-1] <= '9')) && ((e[i+1] >= 'a' && e[i+1] <= 'z') || (e[i+1] >= '0' && e[i+1] <= '9'))))
 				{
 					printf("Invalid Email Address. After and before '@' should contain lowercase alphabets or numbers.\n");
 					return 1;
